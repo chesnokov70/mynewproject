@@ -1,0 +1,2 @@
+Source file 1
+Source file 2 + new line

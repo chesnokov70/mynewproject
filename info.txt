@@ -1,0 +1,41 @@
+git --version
+cat /etc/os-release
+sudo apt-get install git
+sudo yum install git
+git config --global user.name "Sergei Chesnokov"
+git config --global user.email "ches.tranveks@gmail.com"
+git config -l
+cat /home/ches/.gitconfig
+mkdir myproject
+git init .
+git status
+git add .
+git commit -m "added file1 and file2"
+git log
+git log -1
+git log -1 -p
+git restore fille1.txt
+# -------------------------
+git add .
+git diff --staged
+vim .gitignore
+git remote add origin git@github.com:USERNAME/REPO.git
+git remote add origin git@github.com:chesnokov70/mynewproject.git
+git push -u origin main
+
+# 1. Проверка ключа
+ssh -T git@github.com
+
+# 2. Проверка remote
+git remote -v
+
+# 3. Push
+git push -u origin main
+#-------------------------------
+ssh-keygen
+*.pub copy to github
+#-------------------
+git remote -v 
+git remote set-url origin git@github.com:chesnokov70/myproject.git - change http / ssh
+
+
